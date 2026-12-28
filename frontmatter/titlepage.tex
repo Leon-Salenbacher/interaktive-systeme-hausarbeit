@@ -1,0 +1,49 @@
+% !TEX root = ../main.tex
+\documentclass[../main.tex]{subfiles}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+
+    % ==========================================
+    % LOGO
+    % ==========================================
+    \includegraphics[
+        width=0.35\textwidth
+    ]{\UniversityLogo}
+
+    \vspace{1.3cm}
+
+    % ==========================================
+    % TITEL
+    % ==========================================
+    {\scshape\Large \DocumentType \space -- \Module \par}
+    \vspace{1cm}
+    {\huge\bfseries \LongTitle \par}
+    \vspace{2.5cm}
+
+    % ==========================================
+    % AUTOREN
+    % ==========================================
+    {\Large\itshape
+        \AuthorFullName\par}
+    \vspace{0.5cm}
+    {\large \today\par}
+    \vfill
+
+    % ==========================================
+    % STUDIENINFORMATIONEN
+    % ==========================================
+    \begin{tabular}{rl}
+        \textbf{Kurs:}
+         & \Course              \\[0.3cm]
+
+        \textbf{Matrikelnummern:}
+         & \MatriculationNumber \\[0.3cm]
+
+        \textbf{Bearbeitungszeitraum:}
+         & \ProcessingTime
+    \end{tabular}
+
+\end{titlepage}

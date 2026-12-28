@@ -6,38 +6,106 @@
 % 2. GRUNDLAGEN
 % ==============================================
 \section{Grundlagen}
+\label{sec:grundlagen}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Nutzer*innenanalyse}
+\label{subsec:nutzeranalyse}
 
+
+\subsection{Identifikation typischer Nutzer*innen}
+Als primäre Nutzer*innengruppe der Internetpräsenz einer Arztpraxis lassen sich primär Patient*innen identifizieren. Diese lassen sich dabei bezüglich verschiedener Eigenschaften und Anforderungen unterteilen:
+
+\begin{itemize}
+    \item Alter und gesundheitlicher Zustand
+    \item Erfahrung im Umgang mit digitalen Systemen
+    \item bestehendes oder erstmaliges Behandlungsverhältnis
+    \item Dringlichkeit des Anliegens
+    \item Zielsetzung der Nutzung
+\end{itemize}
+
+Zusätzlich zu den Patient*innen stellen Angehörige aber auch Mitarbeiter*innen weitere mögliche Nutzer*innengruppen dar. Im Rahmen dieser Arbeit liegt der Fokus allerdings auf Patient*innen.
+
+\subsection{Personas}
+\label{subsec:personas}
+Personas stellen archetypische Vertreter*innen einer Nutzer*innengruppe dar und repräsentieren dabei deren unterschiedliche Eigenschaften, Verhaltensweisen und Ziele.
+
+Für die weitere Evaluierung werden für diese Arbeit drei hypoithetische Personas definiert, welche dabei unterschiedliche Anforderungen an die Internetpräsenz der Arztpraxis stellen beziehungsweise repräsentieren. Diese Personas basieren dabei auf angenommenen Nutzungsstituationen und wurden nicht empirisch erhoben.
 
 \begin{table}[htbp]
     \centering
-    \caption{Fragen die beantwortet werden sollen}
-    \label{tab:fragen-der-seminararbeit}
+    \caption{Personas der Internetpräsenz}
+    \label{tab:personas}
+    \renewcommand{\arraystretch}{1.3}
 
-    \begin{tabularx}{\textwidth}{l l X}
+    \begin{tabularx}{\textwidth}{lXXX}
         \toprule
-        \textbf{Frage}                     &
-        \textbf{Antwort}                                                         \\
+        \textbf{Eigenschaften}
+         & \textbf{Thomas Weber}
+         & \textbf{Ingrid Müller}
+         & \textbf{Sarah Schneider}                     \\
         \midrule
 
-        \textbf{Wer sind typische Nutzer?} &
-        Patienten, Arbeitssuchende
-        \\
+        Alter
+         & 28 Jahre
+         & 73 Jahre
+         & 36 Jahre                                     \\
 
-        \textbf{Welche Ziele haben die Nutzer, wenn sie die Internetpräsenz nutzen?}
-                                           &
+        Beruf
+         & Angestellter
+         & Rentnerin
+         & Angestellter                                 \\
 
-        Patienten: Informationen über die Behandlungsmöglichkeiten, Öffnungszeiten, Terminbuchung, Kontakt Möglichkeiten;
-        Arbeitssuchende: offene Jobs, Ausbildungs möglichkeiten, Team atmosphäre \\
+        Digitale Kompetenz
+         & Hoch
+         & Gering
+         & Hoch                                         \\
 
-        \textbf{Sind Ihnen bekannte Richtlinien der SW-Ergonomie eingehalten?}
-                                           &                                     \\
+        Patient*innentyp
+         & Akutpatient
+         & Bestandspatientin
+         & Neupatientin                                 \\
 
-        \textbf{Wie bewerten Sie die Usability der Internetseite?}
-                                           &                                     \\
+        Ziel
+         & Kurzfristige Terminvereinbarung
+         & Bestellung eines Folgerezepts
+         & Suche einer geeigneten Hausarztpraxis        \\
+
+        Anforderungen
+         & Schnelle Informationsbeschaffung
+         & Verständliche Navigation und gute Lesbarkeit
+         & Informationen zu Leistungen und Erstbesuch   \\
 
         \bottomrule
     \end{tabularx}
 \end{table}
 
+
+
+\subsection{Anwendungsszenarien}
+\label{subsec:Anwendungsszenarien}
+Auf Grundlage der in \autoref{tab:personas} definierten Personas werden unterschiedliche Anwendungsszenarien abgeleitet.
+
+\begin{description}
+    \item[S1 -- Terminvereinbarung:]
+          Thomas Weber leidet unter einem akuten Infekt und möchte herausfinden, wann eine Infektsprechstunde stattfindet und wie er einen Behandlungstermin vereinbaren kann.
+
+    \item[S2 -- Rezeptbestellung:]
+          Ingrid Müller benötigt ein Folgerezept für eines ihrer regelmäßig eingenommenen Medikamente. Hierzu möchte sie sich über die Möglichkeit und Voraussetzungen einer Rezeptbestellung informieren.
+
+    \item[S3 -- Erstbesuch:]
+          Sarah Schneider ist kürzlich nach Ebersbach gezogen und sucht eine neue Hausarztpraxis. Sie möchte sich über die angebotenen Leistungen, die Erreichbarkeit der Praxis sowie den Ablauf ihres ersten Praxisbesuchs informieren.
+\end{description}
+
+
+\section{Heuristische Evaluierung}
+\label{sec:heuristische-Evaluierung}
+\subsection{Methodisches Vorgehen}
+Die heuristische Evaluierung beschreibt eine analytische Evaluierungsmethode, bei welcher die Benutzeroberfläche anhand von vorab definierten Benutzbarkeitskriterien untersucht wird.
+
+Für diese Evaluierung werden die in \autoref{subsec:Anwendungsszenarien} definierten Aufgaben aus Sicht der jeweiligen Persona betrachtet und bezüglich der Einhaltung ausgewählter ergonomischer Gestaltungsrichtlinien bewertet.
+
+In der Evaluierung werden dabei jeweils drei Richtlinien der Dialoggestaltung und der Informationsdarstellung betrachtet.
+
+Da bei der Evaluierung keine tatsächlichen Nutzer*innen beteiligt sind, stellen die in dieser Arbeit getroffenen Ergebnisse nur eine subjektive Einschätzung des Autors dar und erheben keinen Anspruch auf Richtigkeit.
 
 \end{document}
